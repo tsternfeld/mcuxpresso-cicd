@@ -36,7 +36,7 @@ int main(void)
     /* Init board hardware. */
     BOARD_InitHardware();
 
-    PRINTF("Hello NXP, test me!\r\n");
+    PRINTF("Hello NXP, another test!\r\n");
 
     while (1)
     {
